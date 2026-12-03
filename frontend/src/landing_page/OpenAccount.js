@@ -1,15 +1,16 @@
-import React from 'react';
+import React from "react";
+import { DASHBOARD_URL } from "../config";
 
 function OpenAccount() {
-    return ( 
-        <div className='container p-5 mb-5'>
-            <div className='row text-center'>
-                <h1 className='mt-5'>Open a Zerodha account</h1>
-                <p>Modern platforms and apps, 0 investments, and flat 20 intraday and F&O trades.</p>
-                <button className='p-2 btn btn-primary fs-5 mb-5' style={{width:"20%", margin:"0 auto"}}>Sign up now</button>
-            </div>
-        </div>
-     );
+  return (
+    <div className="container p-5 mb-5">
+      <div className="row text-center">
+        <h1 className="mt-5">Try the Kestrel demo</h1>
+        <p>Explore the trading dashboard with sample holdings and virtual money. No sign-up needed.</p>
+        <a href={DASHBOARD_URL} className="p-2 btn btn-primary fs-5 mb-5" style={{ width: "20%", margin: "0 auto" }}>Open dashboard</a>
+      </div>
+    </div>
+  );
 }
 
 export default OpenAccount;

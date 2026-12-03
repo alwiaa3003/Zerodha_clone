@@ -17,13 +17,13 @@ function Hero() {
           <a href="">Track account opening</a>
           <a href="">Track segment activation</a>
           <a href="">Intraday margins</a>
-          <a href="">Kite user manual</a>
+          <a href="">Dashboard guide</a>
         </div>
         <div className="col-6 p-3">
           <h1 className="fs-3">Featured</h1>
           <ol>
             <li>
-              <a href="">Current Takeovers and Delisting - January 2024</a>
+              <a href="">How the demo uses sample prices</a>
             </li>
             <li>
               <a href="">Latest Intraday leverages - MIS & CO</a>

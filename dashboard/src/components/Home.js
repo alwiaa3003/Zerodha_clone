@@ -6,6 +6,9 @@ import TopBar from "./TopBar";
 const Home = () => {
   return (
     <>
+      <div style={{ backgroundColor: "#fef3c7", fontSize: "13px", textAlign: "center", padding: "6px 12px" }}>
+        Kestrel is a demo project. Not a real broker: sample prices, virtual money, no real trades.
+      </div>
       <TopBar />
       <Dashboard />
     </>

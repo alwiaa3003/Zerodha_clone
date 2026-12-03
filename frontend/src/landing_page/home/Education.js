@@ -1,22 +1,21 @@
-import React from 'react';
+import React from "react";
+import { GITHUB_URL } from "../../config";
 
 function Education() {
-    return ( 
-        <div className='container mt-5'>
-            <div className='row'>
-                <div className='col-6'>
-                    <img src='media/images/education.svg' style={{width:"75%"}}/>
-                </div>
-                <div className='col-6'>
-                    <h1 fs-2>Free and open market education</h1>
-                    <p>Varsity, the largest online stock market education book in the world covering everything from the basics to advanced trading.</p>
-                    <a href='' style={{textDecoration:"none"}}>Varsity</a>
-                    <p className='mt-5'>TradingQ&A, the most active trading and investment community in India for all your market related queries.</p>
-                    <a href='' style={{textDecoration:"none"}}>TradingQ&A</a>
-                </div>
-            </div>
+  return (
+    <div className="container mt-5">
+      <div className="row">
+        <div className="col-6">
+          <img src="media/images/learn.svg" alt="Learning" style={{ width: "75%" }} />
         </div>
-     );
+        <div className="col-6">
+          <h1 className="fs-2">Learn by building</h1>
+          <p>Kestrel was built as a full-stack practice project. Read the code to see how the pages, API and database work together.</p>
+          <a href={GITHUB_URL} style={{ textDecoration: "none" }}>View the source</a>
+        </div>
+      </div>
+    </div>
+  );
 }
 
 export default Education;
