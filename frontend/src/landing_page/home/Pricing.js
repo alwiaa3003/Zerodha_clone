@@ -7,7 +7,7 @@ function Pricing() {
       <div className="row">
         <div className="col-4">
           <h1 className="mb-3 fs-2">Free to use</h1>
-          <p>Kestrel is a demo, so nothing costs anything. The charges shown are sample figures to make the app feel realistic.</p>
+          <p>Zerodha Clone is a demo, so nothing costs anything. The charges shown are sample figures to make the app feel realistic.</p>
           <Link to="/pricing" style={{ textDecoration: "none" }}>See pricing</Link>
         </div>
         <div className="col-2"></div>

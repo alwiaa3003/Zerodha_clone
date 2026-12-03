@@ -6,12 +6,12 @@ function Navbar() {
   return (
     <>
       <div className="text-center py-2 px-3" style={{ backgroundColor: "#fef3c7", fontSize: "14px" }}>
-        Kestrel is a demo project for learning. It is not a real broker: no real money, accounts or trades.
+        Zerodha Clone is a demo project for learning. It is not Zerodha and is not affiliated with Zerodha: no real money, accounts or trades.
       </div>
       <nav className="navbar navbar-expand-lg border-bottom" style={{ backgroundColor: "#fff" }}>
         <div className="container p-2">
           <Link className="navbar-brand" to="/">
-            <img src="/media/images/logo.svg" style={{ height: "36px" }} alt="Kestrel" />
+            <img src="/media/images/logo.svg" style={{ height: "36px" }} alt="Zerodha Clone" />
           </Link>
           <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span className="navbar-toggler-icon"></span>

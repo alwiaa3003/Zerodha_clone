@@ -9,7 +9,7 @@ function Hero() {
       <div className="row p-5 mt-5 border-top text-muted fs-6" style={{ lineHeight: "1.8", fontSize: "1.2em" }}>
         <div className="col-6 p-5">
           <p>
-            Kestrel started as a practice project: build the main parts of an online trading app from scratch,
+            Zerodha Clone started as a practice project: build the main parts of an online trading app from scratch,
             front to back.
             <br /><br />
             It has two React apps. This website introduces the product, and the dashboard is where you watch
@@ -20,7 +20,7 @@ function Hero() {
           <p>
             Behind them is a Node.js and Express API that stores orders, holdings and positions in MongoDB.
             <br /><br />
-            Kestrel is not a broker and does not handle real money. All prices and portfolio figures are sample
+            Zerodha Clone is not a broker and does not handle real money. All prices and portfolio figures are sample
             data.
           </p>
         </div>

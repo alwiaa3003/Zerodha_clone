@@ -21,7 +21,7 @@ function Stats() {
           <p className="text-muted">A small set of screens that show how a trading platform is put together.</p>
         </div>
         <div className="col-6 p-5">
-          <img src="media/images/hero.svg" alt="Kestrel dashboard" style={{ width: "100%" }} />
+          <img src="media/images/hero.svg" alt="Zerodha Clone dashboard" style={{ width: "100%" }} />
           <div className="text-center">
             <Link to="/products" className="mx-5" style={{ textDecoration: "none" }}>Explore the product</Link>
             <a href={DASHBOARD_URL} style={{ textDecoration: "none" }}>Try the demo</a>

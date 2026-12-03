@@ -19,7 +19,7 @@ const Menu = () => {
 
   return (
     <div className="menu-container">
-      <img src="/logo.svg" style={{ width: "40px" }} alt="Kestrel" />
+      <img src="/logo.svg" style={{ width: "40px" }} alt="Zerodha Clone" />
       <div className="menus">
         <ul>
           <li>

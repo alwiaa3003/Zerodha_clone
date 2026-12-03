@@ -15,7 +15,7 @@ function Universe() {
     <div className="container">
       <div className="row text-center">
         <h1>Built with</h1>
-        <p>The tools behind Kestrel</p>
+        <p>The tools behind Zerodha Clone</p>
         {stack.map((item) => (
           <div className="col-4 p-3 mt-5" key={item.name}>
             <h3 className="fs-4">{item.name}</h3>

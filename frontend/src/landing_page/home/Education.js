@@ -10,7 +10,7 @@ function Education() {
         </div>
         <div className="col-6">
           <h1 className="fs-2">Learn by building</h1>
-          <p>Kestrel was built as a full-stack practice project. Read the code to see how the pages, API and database work together.</p>
+          <p>Zerodha Clone was built as a full-stack practice project. Read the code to see how the pages, API and database work together.</p>
           <a href={GITHUB_URL} style={{ textDecoration: "none" }}>View the source</a>
         </div>
       </div>

@@ -1,10 +1,10 @@
-# Kestrel: demo trading platform
+# Zerodha Clone: demo trading platform
 
 **Live demo:** https://zerodha-clone-alpha-lime.vercel.app (dashboard: https://zerodha-clone-dashboard-phi.vercel.app)
 
-**Kestrel is a portfolio project for learning full-stack development. It is not a real broker: there is no real money, no real accounts and no real trades. It is not affiliated with any company.**
+**Zerodha Clone is a portfolio project for learning full-stack development. It is not a real broker: there is no real money, no real accounts and no real trades. It is not affiliated with Zerodha or any other company.**
 
-It started as a practice clone of a stockbroker's website and has been rebranded with original content.
+A practice project modelled on Zerodha's website and trading dashboard, built with original artwork and text.
 
 ## What's inside
 

@@ -24,7 +24,7 @@ function ProductsPage() {
       <LeftSection
         imageUrl="media/images/learn.svg"
         productName="Open source"
-        productDescription="Every part of Kestrel is on GitHub, so you can read how it works or run it yourself."
+        productDescription="Every part of Zerodha Clone is on GitHub, so you can read how it works or run it yourself."
         learnMore={GITHUB_URL}
       />
       <Universe />

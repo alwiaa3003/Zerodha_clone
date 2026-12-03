@@ -19,7 +19,7 @@ function Team() {
           <h6>Developer</h6>
         </div>
         <div className="col-6 p-5">
-          I built Kestrel to practise React, Node.js, Express and MongoDB by recreating the kind of screens a
+          I built Zerodha Clone to practise React, Node.js, Express and MongoDB by recreating the kind of screens a
           trading app needs.
           <br /><br />
           See more of my projects on <a href={GITHUB_PROFILE_URL} style={{ textDecoration: "none" }}>GitHub</a>.

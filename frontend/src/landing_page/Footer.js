@@ -9,8 +9,8 @@ function Footer() {
     <div className="container border-top mt-5">
       <div className="row mt-5">
         <div className="col">
-          <img src="/media/images/logo.svg" style={{ height: "36px" }} alt="Kestrel" />
-          <p className="mt-3">&copy; 2026 Kestrel, a demo project.</p>
+          <img src="/media/images/logo.svg" style={{ height: "36px" }} alt="Zerodha Clone" />
+          <p className="mt-3">&copy; 2026 Zerodha Clone, a demo project.</p>
         </div>
         <div className="col">
           <p>Try it</p>
@@ -31,9 +31,9 @@ function Footer() {
       </div>
       <div className="mt-5 mb-5 text-muted" style={{ fontSize: "14px" }}>
         <p>
-          Kestrel is a portfolio project built to practise full-stack development with React, Node.js, Express and
-          MongoDB. It is not a stock broker, is not registered with any regulator, and is not affiliated with any
-          real company. Prices, holdings and orders are sample data. Nothing on this site is investment advice.
+          Zerodha Clone is a portfolio project built to practise full-stack development with React, Node.js, Express and
+          MongoDB. It is not a stock broker, is not registered with any regulator, and is not affiliated with Zerodha or any
+          other company. Prices, holdings and orders are sample data. Nothing on this site is investment advice.
         </p>
       </div>
     </div>

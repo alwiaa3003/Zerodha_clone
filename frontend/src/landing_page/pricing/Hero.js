@@ -5,7 +5,7 @@ function Hero() {
     <div className="container">
       <div className="row p-5 mt-5 text-center">
         <h2>Charges</h2>
-        <p className="text-muted mt-3 fs-5">Kestrel is free. These are sample charges, applied to virtual money only.</p>
+        <p className="text-muted mt-3 fs-5">Zerodha Clone is free. These are sample charges, applied to virtual money only.</p>
       </div>
       <div className="row mt-5 p-5 text-center">
         <div className="col-4 p-4">
